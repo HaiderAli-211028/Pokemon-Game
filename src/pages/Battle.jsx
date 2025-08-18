@@ -24,8 +24,18 @@ export default function Battle() {
       return `${winner === "p1" ? p1.name : p2.name} Victorious!`;
     }
     if (rounds.length === 0) {
-      return "⚡ Begin Battle";
+      return (
+        <>
+          <img
+            src="/ball.png"
+            alt="Battle Start"
+            className="inline w-5 h-5 mr-1 align-middle"
+          />
+          Begin Battle
+        </>
+      );
     }
+
     return "⚔️ Next Round";
   };
 
